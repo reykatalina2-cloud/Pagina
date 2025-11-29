@@ -1,0 +1,11 @@
+.Titulo-1 {
+      color: #f9f9f9;            /* Color del texto */
+  font-size: 40px;           /* Tamaño de la letra */
+  font-family: Arial, sans-serif;  /* Tipo de fuente */
+  font-weight: bold;         /* Negrita (normal, bold, 100-900) */
+  letter-spacing: 2px;       /* Espacio entre letras */
+  word-spacing: 5px;         /* Espacio entre palabras */
+  line-height: 1.5;          /* Altura de línea (espaciado vertical) */
+margin-top: 60px;
+margin-left: 250px;
+} 
